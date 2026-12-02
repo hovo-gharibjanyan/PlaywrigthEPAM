@@ -1,5 +1,5 @@
 import { test, expect } from './fixtures';
-import { SORT_EXAMPLES, type SortOrder } from '../test-data/products';
+import { SORT_EXAMPLES, type SortOrder } from '../test-data/testData';
 import { sortedNumbers, sortedStrings } from '../utils/sorting';
 import type { ProductsPage } from '../pages/ProductsPage';
 

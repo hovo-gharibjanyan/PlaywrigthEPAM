@@ -1,5 +1,5 @@
 import { test, expect } from './fixtures';
-import { SEARCH_EXAMPLES } from '../test-data/products';
+import { SEARCH_EXAMPLES } from '../test-data/testData';
 
 /**
  * Feature: Practice Software Testing core functionality

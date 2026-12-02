@@ -1,5 +1,5 @@
 import { test, expect } from './fixtures';
-import { ADD_TO_BASKET_EXAMPLES, FILLER_PRODUCT } from '../test-data/products';
+import { ADD_TO_BASKET_EXAMPLES, FILLER_PRODUCT } from '../test-data/testData';
 import type { ProductsPage } from '../pages/ProductsPage';
 import type { ProductDetailsPage } from '../pages/ProductDetailsPage';
 

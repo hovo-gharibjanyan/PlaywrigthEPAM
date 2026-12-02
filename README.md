@@ -29,7 +29,9 @@ reads like the feature file.
 │   ├── BasePage.ts
 │   ├── ProductsPage.ts
 │   └── ProductDetailsPage.ts
-├── test-data/products.ts     # Examples tables as typed data
+├── test-data/
+│   ├── json/                 # test data in JSON (one file per scenario + products.json)
+│   └── testData.ts           # reads the JSON files and exposes typed data to specs
 ├── tests/
 │   ├── fixtures.ts           # custom fixtures that inject page objects
 │   └── *.spec.ts             # one spec per scenario outline
@@ -37,6 +39,22 @@ reads like the feature file.
 ├── docs/                     # logs of local test runs
 └── playwright.config.ts
 ```
+
+## Test data (JSON)
+
+All test data is stored in JSON files under [`test-data/json/`](test-data/json/) and mirrors the
+`Examples:` tables of the feature file:
+
+| File | Used by |
+|------|---------|
+| `products.json` | product catalogue (name, price, category, brand), referenced by key |
+| `viewProductDetails.json` | View product details |
+| `searchProducts.json` | Search for products by keyword |
+| `sortProducts.json` | Sort products |
+| `addToBasket.json` | Add a product to the basket |
+
+[`test-data/testData.ts`](test-data/testData.ts) reads the files with `fs`, resolves product keys
+(failing fast on a typo) and exports typed arrays. To add a test case, just add a row to the JSON file.
 
 ## Configuration highlights (`playwright.config.ts`)
 
