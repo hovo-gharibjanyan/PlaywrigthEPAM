@@ -4,15 +4,16 @@ import type { ProductsPage } from '../pages/ProductsPage';
 import type { ProductDetailsPage } from '../pages/ProductDetailsPage';
 
 /**
- * Navigates to a product inside the SPA (Home -> product card) instead of `page.goto`,
- * so the basket state is kept and the site's bot protection is not triggered by repeated reloads.
+ * Goes back to the products list and opens another product, all inside the SPA.
+ * Avoiding full page reloads keeps the test fast and does not trigger the site's
+ * bot protection (Cloudflare) on CI runners.
  */
 async function navigateToProduct(
   productsPage: ProductsPage,
   productDetailsPage: ProductDetailsPage,
   productName: string,
 ): Promise<void> {
-  await productsPage.goHome();
+  await productsPage.goBack();
   await productsPage.waitForProducts();
   await productsPage.openProduct(productName);
   await productDetailsPage.waitForLoaded();

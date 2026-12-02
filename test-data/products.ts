@@ -1,7 +1,6 @@
 /** Test data taken from the Examples tables of features/practice_software_testing.feature */
 
 export interface ProductData {
-  id: string;
   name: string;
   price: string;
   category: string;
@@ -10,21 +9,18 @@ export interface ProductData {
 
 export const PRODUCTS: Record<string, ProductData> = {
   combinationPliers: {
-    id: '01M8T7PDP1KWDZ8QMQPNQFSRZX',
     name: 'Combination Pliers',
     price: '$14.15',
     category: 'Pliers',
     brand: 'ForgeFlex Tools',
   },
   clawHammer: {
-    id: '01M8T7PDPDKJW5BMC0KKXCZ6BZ',
     name: 'Claw Hammer',
     price: '$11.48',
     category: 'Hammer',
     brand: 'MightyCraft Hardware',
   },
   slipJointPliers: {
-    id: '01M8T7PDP9NCM3Y0Z0M60QPD4P',
     name: 'Slip Joint Pliers',
     price: '$9.17',
     category: 'Pliers',

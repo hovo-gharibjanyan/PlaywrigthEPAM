@@ -33,7 +33,8 @@ test.describe('Guest functionality on the products page - View product details',
 
       await test.step('Then the product details page should be displayed', async () => {
         await productDetailsPage.waitForLoaded();
-        await expect(productDetailsPage.page).toHaveURL(new RegExp(`/product/${product.id}$`));
+        // IDs are regenerated when the demo DB is reset, so only the URL format is checked.
+        await expect(productDetailsPage.page).toHaveURL(/\/product\/[A-Z0-9]{26}$/);
       });
 
       await test.step(`And the product name should be "${product.name}"`, async () => {

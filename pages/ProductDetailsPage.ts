@@ -21,11 +21,6 @@ export class ProductDetailsPage extends BasePage {
     this.toast = page.getByRole('alert');
   }
 
-  async open(productId: string): Promise<void> {
-    await this.page.goto(`/product/${productId}`);
-    await this.waitForLoaded();
-  }
-
   async waitForLoaded(): Promise<void> {
     await expect(this.page).toHaveURL(/\/product\/[A-Z0-9]+/);
     await expect(this.productName).toBeVisible();
