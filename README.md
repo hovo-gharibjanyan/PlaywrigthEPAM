@@ -1,5 +1,7 @@
 # PlaywrightEPAM
 
+[![Playwright Tests](https://github.com/hovo-gharibjanyan/PlaywrigthEPAM/actions/workflows/playwright.yml/badge.svg)](https://github.com/hovo-gharibjanyan/PlaywrigthEPAM/actions/workflows/playwright.yml)
+
 UI test automation for [Practice Software Testing](https://practicesoftwaretesting.com/) built with
 [Playwright Test](https://playwright.dev/) and TypeScript (EPAM, Module 3: Playwright).
 
@@ -93,6 +95,25 @@ Open the HTML report:
 npm run report
 ```
 
+## CI (GitHub Actions)
+
+[`.github/workflows/playwright.yml`](.github/workflows/playwright.yml) runs the suite on every push and pull request
+in a matrix of **chromium / firefox / webkit** (headless, 2 workers, 2 retries) and uploads the HTML report
+of each browser as a build artifact.
+
 ## Results
 
-Logs of local runs are stored in [`docs/`](docs/).
+| Browser | Tests | Result |
+|---------|-------|--------|
+| Chromium (Chrome) | 15 | ✅ 15 passed |
+| Firefox | 15 | ✅ 15 passed |
+| WebKit (Safari) | 15 | ✅ 15 passed |
+
+Latest green run: [GitHub Actions](https://github.com/hovo-gharibjanyan/PlaywrigthEPAM/actions/workflows/playwright.yml).
+A local run log is stored in [`docs/`](docs/).
+
+## Notes on stability
+
+- Product IDs are **not** hard-coded: the demo database is reset periodically and IDs change.
+- Tests navigate inside the SPA (clicks / browser Back) instead of repeated `page.goto`,
+  which keeps them fast and avoids the site's Cloudflare bot check on CI runners.
