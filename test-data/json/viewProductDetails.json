@@ -1,0 +1,8 @@
+{
+  "scenario": "View product details",
+  "examples": [
+    { "product": "combinationPliers" },
+    { "product": "clawHammer" },
+    { "product": "slipJointPliers" }
+  ]
+}

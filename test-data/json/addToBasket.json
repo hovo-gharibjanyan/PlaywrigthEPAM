@@ -1,0 +1,9 @@
+{
+  "scenario": "Add a product to the basket",
+  "fillerProduct": "combinationPliers",
+  "examples": [
+    { "initialCount": 0, "product": "combinationPliers", "expectedCount": 1 },
+    { "initialCount": 1, "product": "clawHammer", "expectedCount": 2 },
+    { "initialCount": 3, "product": "slipJointPliers", "expectedCount": 4 }
+  ]
+}

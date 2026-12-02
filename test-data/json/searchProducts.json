@@ -1,0 +1,8 @@
+{
+  "scenario": "Search for products by keyword",
+  "examples": [
+    { "searchTerm": "hammer" },
+    { "searchTerm": "pliers" },
+    { "searchTerm": "saw" }
+  ]
+}

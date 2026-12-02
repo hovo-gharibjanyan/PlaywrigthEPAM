@@ -1,0 +1,20 @@
+{
+  "combinationPliers": {
+    "name": "Combination Pliers",
+    "price": "$14.15",
+    "category": "Pliers",
+    "brand": "ForgeFlex Tools"
+  },
+  "clawHammer": {
+    "name": "Claw Hammer",
+    "price": "$11.48",
+    "category": "Hammer",
+    "brand": "MightyCraft Hardware"
+  },
+  "slipJointPliers": {
+    "name": "Slip Joint Pliers",
+    "price": "$9.17",
+    "category": "Pliers",
+    "brand": "MightyCraft Hardware"
+  }
+}
